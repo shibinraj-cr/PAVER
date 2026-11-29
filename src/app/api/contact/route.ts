@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import nodemailer from 'nodemailer'
 
-const TO_EMAIL = 'sales@paverchemco.in, business@furner.in'
+const TO_EMAIL = 'sales@paverchemco.in'
 
 async function appendToSheet(data: Record<string, string>) {
   const webhookUrl = process.env.SHEETS_WEBHOOK_URL
