@@ -10,7 +10,7 @@ export const siteConfig = {
   logo: '/images/logo-red.png',
   phone: '+91 9994491827',
   phone2: '+91 63820 13772',
-  email: 'business@furner.in',
+  email: 'sales@paverchemco.in',
   address: 'No: 11/891 Malabar Shopping Mahal, Mele Pattambi, Kerala-679306, India',
   cin: 'U23913KL2024PTC085623',
   company: 'Furner RefraCeram Private Limited',

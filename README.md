@@ -216,4 +216,4 @@ To add a new content type (e.g. Projects/Case Studies):
 
 ---
 
-*Paver Chemco · Furner RefraCeram Private Limited · business@furner.in · +91 9994491827*
+*Paver Chemco · Furner RefraCeram Private Limited · sales@paverchemco.in · +91 9994491827*

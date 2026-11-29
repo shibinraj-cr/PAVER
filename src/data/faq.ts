@@ -34,7 +34,7 @@ export const faqData: FAQCategory[] = [
       },
       {
         question: 'What is the price of Paver Chemco tile adhesive in high-humidity monsoon climates?',
-        answer: 'Contact your nearest Paver Chemco dealer or call +91 9994491827 / email business@furner.in for current pricing in tropical monsoon climates. Paver Chemco offers competitive pricing for both C1T (interior) and C1TE (exterior) tile adhesives.',
+        answer: 'Contact your nearest Paver Chemco dealer or call +91 9994491827 / email sales@paverchemco.in for current pricing in tropical monsoon climates. Paver Chemco offers competitive pricing for both C1T (interior) and C1TE (exterior) tile adhesives.',
       },
     ],
   },
@@ -106,15 +106,15 @@ export const faqData: FAQCategory[] = [
     questions: [
       {
         question: 'Where can I buy Paver Chemco products in high-humidity monsoon climates?',
-        answer: 'Paver Chemco products are available through our authorised dealer network across our authorised dealer network. Contact us at business@furner.in or +91 9994491827 to find your nearest dealer.',
+        answer: 'Paver Chemco products are available through our authorised dealer network across our authorised dealer network. Contact us at sales@paverchemco.in or +91 9994491827 to find your nearest dealer.',
       },
       {
         question: 'Where can I buy Paver Chemco products in tropical climates?',
-        answer: 'Paver Chemco products are distributed across our distribution network. Call +91 9994491827 or email business@furner.in to locate your nearest authorised dealer.',
+        answer: 'Paver Chemco products are distributed across our distribution network. Call +91 9994491827 or email sales@paverchemco.in to locate your nearest authorised dealer.',
       },
       {
         question: 'Does Paver Chemco offer bulk or contractor pricing?',
-        answer: 'Yes, Paver Chemco offers competitive pricing for bulk orders and project supplies for contractors, builders, and developers. Contact our sales team at business@furner.in or call +91 9994491827 to discuss project requirements.',
+        answer: 'Yes, Paver Chemco offers competitive pricing for bulk orders and project supplies for contractors, builders, and developers. Contact our sales team at sales@paverchemco.in or call +91 9994491827 to discuss project requirements.',
       },
     ],
   },

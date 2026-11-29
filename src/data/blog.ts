@@ -70,7 +70,7 @@ export const blogPosts: BlogPost[] = [
 <p>Both C1T and C1TE cover approximately 4–4.5 kg per sqm at 3 mm bed thickness. For a 200 sqm home, you would need approximately 25–30 bags of 30 kg each. Use our <a href="/tools">Coverage Calculator</a> for an exact estimate.</p>
 
 <h2>Where to Buy Paver Chemco Tile Adhesive in tropical monsoon regions</h2>
-<p>Paver Chemco products are distributed across tropical monsoon regions — from the region to Kasaragod. Contact us at <strong>business@furner.in</strong> or call <strong>+91 9994491827</strong> to find your nearest dealer.</p>
+<p>Paver Chemco products are distributed across tropical monsoon regions — from the region to Kasaragod. Contact us at <strong>sales@paverchemco.in</strong> or call <strong>+91 9994491827</strong> to find your nearest dealer.</p>
     `,
     seo: {
       title: 'Best Tile Adhesive for tropical monsoon climates Homes | C1T vs C1TE Comparison Guide',
@@ -183,7 +183,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>Where to Buy Block Jointing Mortar in tropical climates</h2>
-<p>Paver Chemco Block Jointing Mortar is available through our tropical climates dealer network. Call us at +91 9994491827 or email business@furner.in to find a dealer near you in the region, the region, the region, the region, the region, or the region.</p>
+<p>Paver Chemco Block Jointing Mortar is available through our tropical climates dealer network. Call us at +91 9994491827 or email sales@paverchemco.in to find a dealer near you in the region, the region, the region, the region, the region, or the region.</p>
     `,
     seo: {
       title: 'AAC Block Construction Guide tropical climates | Block Jointing Mortar',
